@@ -1,16 +1,16 @@
-## Hi there 👋
+## 🚀 JSONViewerTool – Free Online JSON Utilities
 
-<!--
-**coderaviverma/coderaviverma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi 👋 I’m Avinash Verma, creator of **JSONViewerTool** — a fast, privacy-first platform for developers.
 
-Here are some ideas to get you started:
+### 🔧 Popular Tools
+- JSON Viewer
+- JSON Formatter
+- JSON Validator
+- JSON to SQL Converter
+- YAML to JSON Converter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Main Website:** https://jsonviewertool.com  
+📘 **Docs:** https://coderaviverma.github.io/jsonviewertool-docs/  
+🐙 **GitHub:** https://github.com/coderaviverma
+
+All tools run **100% client-side** — no uploads, no tracking.
